@@ -1,0 +1,31 @@
+cat > requirements-minimal.txt << 'EOF'
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# LangChain and related
+langchain==0.1.6
+langchain-community==0.0.19
+langchain-core==0.1.23
+
+# Hugging Face and ML (core only)
+transformers
+torch
+datasets==2.16.1
+accelerate==0.26.1
+sentence-transformers==2.3.1
+
+# MongoDB
+pymongo==4.6.1
+
+# Templates
+jinja2==3.1.3
+
+# Essential utilities
+numpy>=1.26.0
+pandas
+tqdm==4.66.1
+pydantic==2.5.3
+python-dotenv==1.0.0
+
